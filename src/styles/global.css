@@ -4,7 +4,7 @@
 :root {
   --bg: #f8f7f3;
   --text: #25251f;
-  --muted: #77776e;
+  --muted: #6b6b62;
   --line: #deddd4;
   --accent: #d8fb65;
   --dark: #25251f;
@@ -58,6 +58,7 @@ h3 {
   font-weight: 500;
   letter-spacing: -0.055em;
   line-height: 1.25;
+  word-break: keep-all;
 }
 
 .site-header {
@@ -126,7 +127,7 @@ h3 {
 
 .hero h1 {
   margin-bottom: 26px;
-  font-size: clamp(44px, 5.3vw, 76px);
+  font-size: clamp(44px, 4.9vw, 66px);
   line-height: 1.24;
 }
 
@@ -555,7 +556,7 @@ h3 {
   }
 
   .hero h1 {
-    font-size: clamp(38px, 5.5vw, 55px);
+    font-size: clamp(34px, 5.2vw, 50px);
   }
 
   .section-wrap {
@@ -613,7 +614,7 @@ h3 {
   }
 
   .hero h1 {
-    font-size: clamp(39px, 10vw, 54px);
+    font-size: clamp(32px, 10vw, 54px);
     letter-spacing: -0.06em;
   }
 
@@ -662,7 +663,7 @@ h3 {
   .about-content h2,
   .section-heading h2,
   .projects-heading h2 {
-    font-size: clamp(34px, 9vw, 46px);
+    font-size: clamp(30px, 9vw, 46px);
   }
 
   .section-heading,
@@ -716,7 +717,7 @@ h3 {
   }
 
   .contact h2 {
-    font-size: clamp(37px, 10vw, 50px);
+    font-size: clamp(32px, 10vw, 50px);
   }
 
   .contact-details {
